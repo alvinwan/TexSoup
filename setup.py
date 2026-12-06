@@ -55,5 +55,6 @@ setup(
         "Intended Audience :: Developers",
         "Programming Language :: Python :: 3",
         "Topic :: Software Development :: Libraries",
+        "Topic :: Text Processing :: Markup :: LaTeX",
     ],
 )
